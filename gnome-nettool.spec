@@ -3,7 +3,7 @@
 Summary:	Network information tool for GNOME
 Name:		gnome-nettool
 Version:	42.0
-Release:	1
+Release:	2
 Url:		https://projects.gnome.org/gnome-network/
 Source0:	http://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 # Upstream merge request (not yet merged) to fix compilation with meson 0.60+
